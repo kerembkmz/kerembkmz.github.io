@@ -1,0 +1,152 @@
+\documentclass[]{resume-openfont}
+
+\pagestyle{fancy}
+\resetHeaderAndFooter
+
+%--------------------------------------------------------------
+% Convenience command - make it easy to fill template
+
+% Create job position command. Parameters: company, position, location, when
+\newcommand{\resumeHeading}[4]{\runsubsection{\uppercase{#1}}\descript{ | #2}\hfill\location{#3 | #4}\fakeNewLine}
+
+\newcommand{\eduInfo}[1]{{\normalsize #1}\\}
+% Create education heading. Parameters: Name, degree, location, whena
+\newcommand{\educationHeading}[4]{\runsubsection{#1}\hspace*{\fill}  \location{#3 | #4}\\
+\descript{#2}\fakeNewLine}
+
+% Create project heading. Parameters: Name, link, Tech stack
+\newcommand{\projectHeading}[3]{\Project{#1}{#2}
+\descript{#3}\\}
+
+\newcommand{\projectHeadingWithDate}[4]{\Project{#1}{#2}
+\descript{#3 | #4}\\}
+
+% Parameters: courses
+\newcommand{\courseWork}[1]{\textbf{Coursework:} #1}
+
+% Parameters: courses
+\newcommand{\teacherAssistant}[1]{\textbf{Teacher Assistant (TA):} #1}
+ 
+%--------------------------------------------------------------
+\begin{document}
+
+%--------------------------------------------------------------
+%     Profile
+%--------------------------------------------------------------
+\newcommand{\yourName}{Kerem Bekmez}
+\newcommand{\yourEmail}{bkmzkerem@gmail.com}
+\newcommand{\yourPhone}{+1 514 705 41 21}
+\newcommand{\githubUserName}{kerembkmz}
+\newcommand{\linkedInUserName}{kerem-bekmez}
+\newcommand{\googleScholarLink}{https://scholar.google.com/citations?user=s3y2oswAAAAJ&hl=en}
+
+% An alternate profile section 
+% \alignProfileTable
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%     \ralewayBold{\href{\yourWebsiteLink}{\Large \yourName}} & 
+%     Email : \href{mailto:\yourEmail}{\yourEmail}
+%     \\
+%     \href{https://github.com/\githubUserName}{GitHub://\githubUserName} & 
+%     Mobile : \yourPhone
+%     \\
+%     \href{https://www.linkedin.com/in/\linkedInUserName}{LinkedIn://\linkedInUserName} & Website : \href{\yourWebsiteLink}{\yourWebsite}
+%     \\
+% \end{tabular*}
+
+\begin{center}
+    \Huge \scshape \latoRegular{\yourName} \\ \vspace{1pt}
+    \small
+    \href{mailto:\yourEmail}{\underline{\yourEmail}} $|$
+    \href{https://www.linkedin.com/in/\linkedInUserName}
+    {\underline{linkedin/\linkedInUserName}} $|$
+    \href{https://github.com/\githubUserName}
+    {\underline{github/\githubUserName}} $|$
+    \href{\googleScholarLink}{\underline{Google Scholar}}
+\end{center}
+%--------------------------------------------------------------
+%     Education
+%--------------------------------------------------------------
+\section{Education}
+
+\educationHeading{Concordia University}
+{Ph.D. in Computer Science}
+{Montreal, Canada}{May 2026 -- May 2030 (Expected)}
+
+\eduInfo{GPA: 4.30 / 4.30 \quad | \quad Advisor: Prof. Abdelhak Bentaleb \quad | \quad Fast-tracked from thesis-based M.Sc.}
+
+
+\educationHeading{Ozyegin University}
+{B.Sc. in Computer Science}
+{Istanbul, Turkey}{Sep 2021 -- Jun 2025}
+
+\eduInfo{GPA: 3.50 / 4.00 \quad | \quad Magna Cum Laude}
+
+
+\section{Publications and Research Outputs}
+
+\textbf{Peer-Reviewed Publications \& Standards Contributions (IETF)}
+\begin{bullets}
+\item \textbf{Bekmez, K.}, et al.  
+\textit{``Relay-Agnostic Subscriber-Side Joint Bandwidth Estimation and Rate Adaptation for Low-Latency MOQ Transport.''}  
+ACM Multimedia Systems Conference (MMSys '27), Ghent, Belgium, 2027 (to appear).
+\item \textbf{Bekmez, K.}, et al.  
+\textit{``Protection-aware Object Transport with Error-resilient Multipath MOQ Scheduling.''}  
+ACM Multimedia Systems Conference (MMSys '27), Ghent, Belgium, 2027 (to appear).
+\item Shirani, S., Hedayati, R., \textbf{Bekmez, K.}, and Bentaleb, A.  
+\textit{``SPARQ: Sender-Side Pacing and Risk-Aware Adaptation for Low-Latency Media-over-QUIC.''}  
+IEEE/IFIP 22nd International Conference on Network and Service Management (CNSM 2026), Alcal\'{a} de Henares, Spain, 2026.  
+\href{https://doi.org/10.23919/CNSM71600.2026.11814682}{\underline{[DOI]}}
+\item \textbf{Bekmez, K.}, Pehlivanoglu, A., Gurel, Z., and Begen, A. C.  
+\textit{``SyncPlay: Synchronized Video-on-Demand Playback with MoQ.''}  
+ACM Mile-High Video Conference (MHV '26), 2026.  
+\href{https://doi.org/10.1145/3789239.3793272}{\underline{[DOI]}}
+\item Gurel, Z., \textbf{Bekmez, K.}, Pehlivanoglu, A., Zengin, A. F., and Begen, A. C.  
+\textit{``Time Travel in MoQ Conferencing.''}  
+ACM Multimedia Systems Conference (MMSys '26), Demos \& Industry Track, 2026.  
+\href{https://doi.org/10.1145/3793853.3798193}{\underline{[DOI]}}
+\item Pehlivanoglu, A., \textbf{Bekmez, K.}, Yumakogullari, B., Gürel, Z., and Begen, A. C.  
+\textit{``Synchronized Video-on-Demand (VoD) Viewing with Media over QUIC Transport.''}  
+IETF Internet-Draft, draft-pehlivanoglu-moq-shareplay-00, 2025.  
+\href{https://datatracker.ietf.org/doc/draft-pehlivanoglu-moq-shareplay/}{\underline{[Link]}}
+\end{bullets}
+
+\section{Research \& Work Experience}
+\resumeHeading{Concordia University \& InterDigital}{Ph.D. Researcher}{Montreal, Canada}{2026 -- Present}
+\begin{bullets}
+    \item Researching scalable, low-latency media delivery over Media over QUIC (MoQ) under Prof. Abdelhak Bentaleb, covering multi-relay distribution, multipath delivery, forward error correction (FEC), and bandwidth estimation.
+    \item Collaborating with InterDigital's media standards team through a Mitacs research internship to align my research with ongoing standardization efforts, contributing to experiment design and setup and presenting a live demo at a 3GPP SA4 standards meeting.
+\end{bullets}
+\sectionsep
+\resumeHeading{Özyegin University}{Undergraduate Researcher}{Istanbul, Turkey}{2023 -- 2025}
+\begin{bullets}
+    \item Conducted two years of research with Prof. Ali C. Begen on Media over QUIC (MoQ), a novel low-latency media transport, investigating synchronized playback, rewind, and object-based delivery over WebTransport.
+    \item Designed and built a MoQ prototype on early moq-rs/moq-js codebases, showcased at multiple IETF MoQ and SVTA meetings; this work led to a co-authored IETF Internet-Draft and to Moqtail, an open-source, draft-16-compliant MoQ framework (Rust/TypeScript) that I helped build as a core contributor.
+\end{bullets}
+\sectionsep
+\resumeHeading{Encore Bilisim Sistemleri}{Software Engineer (Part-time)}{Istanbul, Turkey}{Sep 2023 -- Sep 2025}
+\begin{bullets}
+    \item Built production payment integrations for five POS/payment providers via REST APIs in C\#/.NET, using MySQL for centralized transaction records, achieving 90\%+ test coverage.
+    \item Designed a cross-platform rendering and printing system (XML/JSON templates), deployed to production on 6,000+ registers across multiple countries.
+\end{bullets}
+\sectionsep
+
+%--------------------------------------------------------------
+%     Publications
+%--------------------------------------------------------------
+%--------------------------------------------------------------
+%     Experience (research first)
+%--------------------------------------------------------------
+%--------------------------------------------------------------
+%     Skills
+%--------------------------------------------------------------
+\section{Technical Skills}
+\begin{skillList}
+    \singleItem{\textbf{Programming:}}{Go, C\#, Rust, C++, Python, TypeScript}
+    \\
+    \singleItem{\textbf{Realtime Media \& Networking:}}{MoQ, QUIC, WebTransport, FFmpeg, WebCodecs}
+    \\
+    \singleItem{\textbf{Research Areas:}}{Congestion control, bandwidth estimation, rate adaptation, multipath transport, forward error correction, multi-CDN steering}
+    \\
+    \singleItem{\textbf{Systems \& Tools:}}{Low-latency streaming, Git, Docker, tc-netem}
+\end{skillList}
+\end{document}

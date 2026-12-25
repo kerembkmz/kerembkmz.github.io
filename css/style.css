@@ -1,0 +1,122 @@
+:root{--bg:#ffffff;--fg:#1c2128;--muted:#5b6470;--link:#1f4e8c;--linkh:#123560;--line:#d9dee5;--accent:#1f4e8c;--bar:#b9c6d8}
+html.dark{--bg:#111418;--fg:#e8eaed;--muted:#9aa4b0;--link:#8dbcf0;--linkh:#b8d6f7;--line:#2a323c;--accent:#8dbcf0;--bar:#33425a;color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Charter,'Bitstream Charter','Iowan Old Style',Georgia,serif;font-size:17px;line-height:1.7}
+a{color:var(--link);text-decoration:none}
+a:hover{color:var(--linkh);text-decoration:underline}
+img{max-width:100%;height:auto}
+.wrap{max-width:720px;margin:0 auto;padding:0 32px 80px}
+.wrap.wide{max-width:900px}
+.small{font-size:15px}.muted{color:var(--muted)}
+
+/* nav */
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:36px 0 0;font-size:15px}
+.nav-right{justify-content:flex-end}
+.mark{font-weight:700;font-size:19px;color:var(--fg)}
+.mark:hover{color:var(--fg);text-decoration:none}
+.navlinks{display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px}
+.nav-right{gap:4px 24px}
+.nav a.on{color:var(--fg);font-weight:600}
+.tbtn{display:inline-flex;align-items:center;font:inherit;font-size:15px;color:var(--muted);background:none;border:0;padding:4px;margin:-4px;cursor:pointer}
+.tbtn:hover{color:var(--fg)}
+.ticon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sun{display:none}
+html.dark .sun{display:block}
+html.dark .moon{display:none}
+
+/* headings */
+h1{margin:64px 0 16px;font-size:34px;line-height:1.2;font-weight:700}
+h2{margin:0 0 12px;font-size:22px;line-height:1.3}
+h3{margin:2px 0 3px;font-size:17px;line-height:1.4}
+p{margin:0 0 16px}
+.lead{margin:0 0 16px}
+.lead2{margin:0 0 16px}
+.interests{margin:0 0 48px;font-size:16px}
+
+/* home */
+.hero{display:flex;flex-wrap:wrap-reverse;gap:48px;align-items:flex-end;padding-top:64px}
+.hero-text{flex:1 1 320px;min-width:0}
+.hero-photo{flex:0 0 340px;width:340px;max-width:100%}
+.hero-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.name{margin:0 0 6px;font-size:46px;line-height:1.1}
+.role{font-size:21px;color:var(--muted);margin-bottom:28px}
+.offhours{margin:28px 0 0}
+.offhours strong{color:var(--fg)}
+.sidelinks{display:flex;flex-direction:column;gap:10px;margin-top:22px;font-size:15px}
+a.side{display:flex;align-items:center;gap:12px;color:var(--fg)}
+a.side:hover{color:var(--linkh)}
+.ico{flex:0 0 18px;width:18px;height:18px;fill:currentColor}
+.block{margin-top:64px;padding-top:20px;border-top:1px solid var(--line)}
+.block h2{font-size:21px;margin-bottom:16px}
+.contact{margin-top:48px;font-size:16px}
+.nitem{display:flex;gap:16px;margin-bottom:12px;font-size:16px}
+.nitem .d{flex:0 0 96px;color:var(--muted)}
+.more{display:inline-block;margin-top:6px;font-size:16px}
+
+/* news page */
+.pager{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:16px}
+.pager button{font:inherit;font-size:16px;background:none;border:0;padding:4px 2px;cursor:pointer;color:var(--link)}
+.pager button:hover{color:var(--linkh);text-decoration:underline}
+.pager button[disabled]{color:var(--muted);cursor:default;text-decoration:none}
+.pager button.cur{color:var(--fg);font-weight:700;cursor:default;text-decoration:none}
+#news-all .nitem{margin-bottom:16px}
+#news-all{min-height:200px}
+
+/* research */
+.pubs{display:flex;flex-direction:column;gap:24px;margin-top:20px}
+.pub{border-left:3px solid var(--line);padding:1px 0 1px 18px}
+.pub.acc{border-left-color:var(--accent)}
+.venue{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.pub.acc .venue{color:var(--accent)}
+.authors{font-size:15px}
+.note{font-size:14px;color:var(--muted);font-style:italic;margin:1px 0 0}
+.btns{margin-top:8px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+a.btn{display:inline-block;border:1px solid var(--fg);color:var(--fg);border-radius:4px;padding:1px 14px;font-size:14px;line-height:1.7}
+a.btn:hover{background:var(--fg);color:var(--bg);text-decoration:none}
+.scholar{margin:32px 0 0;font-size:16px}
+
+/* athlete */
+.trail{display:block;width:100%;height:auto;aspect-ratio:960/1496;object-fit:cover;margin:32px 0 64px}
+.races{display:flex;flex-direction:column;gap:36px;margin:20px 0 64px}
+.race{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:flex-start}
+.race img{display:block;flex:0 0 240px;width:240px;aspect-ratio:3/2;object-fit:cover}
+.race-text{flex:1 1 240px;min-width:0}
+.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.label.acc{color:var(--accent)}
+.race-name{font-size:21px;font-weight:700;line-height:1.3;margin:2px 0 6px}
+.result{font-size:15px;color:var(--muted)}
+h2.tight{margin-bottom:4px}
+.chart{display:flex;align-items:flex-end;gap:6px;height:130px;margin:20px 0 6px}
+.chart button{flex:1 1 0;min-width:0;padding:0;border:0;cursor:pointer;background:var(--bar)}
+.chart button[aria-pressed="true"]{background:var(--accent)}
+.chart button:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.axis{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-bottom:28px}
+.tlabel{font-weight:700;margin-bottom:8px}
+.grid4{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);gap:6px 16px;font-size:15px;margin-bottom:32px}
+.grid4 .h{color:var(--muted)}
+
+/* phones and small tablets */
+@media (max-width:770px){
+.hero{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:32px}
+.hero-photo{flex:none;width:100%;max-width:340px}
+}
+@media (max-width:640px){
+.wrap,.wrap.wide{padding:0 20px 56px}
+.nav{padding-top:24px}
+h1{margin-top:44px;font-size:30px}
+.hero{padding-top:36px}
+.name{font-size:36px}
+.role{font-size:19px;margin-bottom:20px}
+.block{margin-top:48px}
+.nitem{gap:12px}.nitem .d{flex-basis:78px;font-size:15px}
+.race img{flex-basis:100%;width:100%}
+.grid4{gap:6px 10px;font-size:14px}
+}
+@media print{.tbtn{display:none}}
+
+.ath-hero{display:flex;gap:40px;align-items:flex-start;margin:0 0 56px}
+.ath-text{flex:1 1 0;min-width:0}
+.ath-hero .trail{flex:0 0 280px;width:280px;margin:0}
+@media (max-width:770px){.ath-hero{flex-direction:column;gap:24px}.ath-hero .trail{flex:none;width:100%;max-width:320px}}

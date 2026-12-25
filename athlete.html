@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Athlete | Kerem Bekmez</title>
+<meta name="description" content="Kerem Bekmez, PhD student at Concordia University working on low-latency live streaming with Media over QUIC, and endurance athlete.">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<div class="wrap">
+<nav class="nav"><a class="mark" href="index.html">Kerem Bekmez</a><div class="navlinks"><a href="index.html">Home</a><a href="research.html">Research</a><a href="cv.pdf">CV</a><a href="athlete.html" class="on" aria-current="page">Athlete</a><button type="button" class="tbtn" data-theme-toggle aria-label="Switch between light and dark mode" title="Switch between light and dark mode"><svg class="ticon moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg><svg class="ticon sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg></button></div></nav>
+<h1>Athlete</h1>
+<div class="ath-hero">
+<div class="ath-text">
+<p>I came to sports late, and they have helped me rediscover myself. I started running about two years ago, and I enjoy almost any sport, from tennis to snowboarding. Lately my focus is triathlon. I am training for my first Ironman 70.3, Ironman 70.3 Musselman in Geneva, New York, on July 11, 2027.</p>
+<p class="small"><a href="https://www.strava.com/athletes/122317402">Follow me on Strava</a> for more detail.</p>
+</div>
+<img class="trail" src="images/trail.jpg" width="960" height="1496" alt="Smiling trail runner in a green shirt and running vest, mid-stride on a forest path">
+</div>
+
+<h2>Races</h2>
+<div class="races">
+<div class="race">
+<img src="images/cycling.jpg" width="1200" height="800" loading="lazy" alt="Cyclist in a white helmet and sunglasses, smiling under tall trees">
+<div class="race-text"><div class="label acc">Upcoming · Jul 11, 2027</div><div class="race-name">Ironman 70.3 Musselman</div><div class="result">Geneva, New York</div></div>
+</div>
+<div class="race">
+<img src="images/istanbul.jpg" width="1200" height="800" loading="lazy" alt="Close-up of a smiling runner in sunglasses and a black shirt at the Istanbul Half Marathon start, with a bridge behind">
+<div class="race-text"><div class="label">Apr 27, 2025</div><div class="race-name">Istanbul Half Marathon</div><div class="result">21.1 km &middot; 1:49 &middot; my fastest half marathon</div></div>
+</div>
+<div class="race">
+<img src="images/ultra.jpg" width="1200" height="800" loading="lazy" alt="Runner in an orange shirt and running vest holding a finisher medal beside a white bear statue">
+<div class="race-text"><div class="label">Jul 19, 2025</div><div class="race-name">Uludağ Ultra Trail</div><div class="result">16 km &middot; 600 m elevation &middot; 2:14</div></div>
+</div>
+</div>
+
+<h2 class="tight">Training load</h2>
+<p class="small muted" id="train-note">Last 10 weeks, total hours per week. Select a week to see its details.</p>
+<div class="chart" id="chart" role="group" aria-label="Weekly training hours"></div>
+<div class="axis"><span id="axis-l">9 weeks ago</span><span id="axis-r">This week</span></div>
+<div class="tlabel" id="week-label"></div>
+<div class="grid4" id="week-table"></div>
+<div class="tlabel">Last 4 weeks</div>
+<div class="grid4" id="month-table"></div>
+</div>
+<script src="data/training.js" defer></script>
+<script src="js/site.js" defer></script>
+</body>
+</html>
